@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bubble Pop - 泡泡龙</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">ARCADE CLASSIC</p>
+        <h1>Bubble <span>Pop</span></h1>
+        <p class="subtitle">发射彩色泡泡，让 3 个或更多同色相连并消除。</p>
+      </header>
+
+      <section class="game-shell" aria-label="泡泡龙游戏">
+        <aside class="panel score-panel">
+          <div class="metric">
+            <span>得分</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="metric">
+            <span>关卡</span>
+            <strong id="level">1</strong>
+          </div>
+          <div class="metric compact">
+            <span>加压倒计时</span>
+            <strong id="misses">5</strong>
+          </div>
+        </aside>
+
+        <div class="board-wrap">
+          <canvas id="game" width="560" height="720" aria-label="游戏画布"></canvas>
+          <div id="overlay" class="overlay hidden">
+            <p id="result-label" class="result-label">CLEAR!</p>
+            <h2 id="result-title">关卡完成</h2>
+            <p id="result-copy">所有泡泡已清除。</p>
+            <button id="action-button" type="button">下一关</button>
+          </div>
+        </div>
+
+        <aside class="panel help-panel">
+          <div class="next">
+            <span>下一个</span>
+            <canvas id="next" width="76" height="76" aria-label="下一个泡泡"></canvas>
+          </div>
+          <div class="controls">
+            <p><b>鼠标</b> 瞄准与发射</p>
+            <p><b>方向键</b> 调整方向</p>
+            <p><b>空格</b> 发射泡泡</p>
+          </div>
+          <div class="audio-controls" aria-label="音频控制">
+            <button id="music-toggle" class="toggle-button active" type="button" aria-pressed="true">音乐 开</button>
+            <button id="sound-toggle" class="toggle-button active" type="button" aria-pressed="true">音效 开</button>
+          </div>
+          <button id="restart" class="ghost-button" type="button">重新开始</button>
+        </aside>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>

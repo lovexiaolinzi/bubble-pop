@@ -1,0 +1,8 @@
+open-design/
+.video-note-*/
+.video-note-*.wav
+.video-note-*.txt
+node_modules/
+.DS_Store
+Thumbs.db
+
